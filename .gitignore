@@ -1,0 +1,17 @@
+# OS and editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Caches and build output
+cache/
+__pycache__/
+*.pyc
+*.pyo
+
+# Local env and keys
+.env
+.env.*
+
+# Logs
+*.log
